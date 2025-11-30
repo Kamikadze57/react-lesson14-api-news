@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-lesson14-api-news/static/css/main.261e54a4.css",
+    "main.js": "/react-lesson14-api-news/static/js/main.d93c00e7.js",
+    "index.html": "/react-lesson14-api-news/index.html",
+    "main.261e54a4.css.map": "/react-lesson14-api-news/static/css/main.261e54a4.css.map",
+    "main.d93c00e7.js.map": "/react-lesson14-api-news/static/js/main.d93c00e7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.261e54a4.css",
+    "static/js/main.d93c00e7.js"
+  ]
+}
